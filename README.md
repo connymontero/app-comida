@@ -2,7 +2,7 @@
 
 Aplicación web de una sola página para registrar pedidos de comida, hecha con Angular y Bootstrap.
 
-Proyecto desarrollado en la carrera de Ingeniería en Informática (INACAP).
+Proyecto en equipo desarrollado en la carrera de Ingeniería en Informática (INACAP).
 
 <!-- Agrega aquí una captura de la página de pedidos:
 ![Pedidos](docs/pedido.png) -->
@@ -42,6 +42,9 @@ src/app/pages/about/     Acerca de FoodApp
 src/app/components/navbar/
 ```
 
-## Autora
+## Equipo
 
-Constanza Montero · [GitHub](https://github.com/connymontero) · [LinkedIn](https://www.linkedin.com/in/constanza-alejandra-montero-flores-5157942ba)
+Proyecto desarrollado en equipo por:
+
+- Constanza Montero · [GitHub](https://github.com/connymontero) · [LinkedIn](https://www.linkedin.com/in/constanza-alejandra-montero-flores-5157942ba)
+- Luis Contreras
