@@ -1,59 +1,47 @@
-# AppComida
+# FoodApp: pedidos de comida
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.10.
+Aplicación web de una sola página para registrar pedidos de comida, hecha con Angular y Bootstrap.
 
-## Development server
+Proyecto desarrollado en la carrera de Ingeniería en Informática (INACAP).
 
-To start a local development server, run:
+<!-- Agrega aquí una captura de la página de pedidos:
+![Pedidos](docs/pedido.png) -->
 
-```bash
-ng serve
-```
+## Funcionalidades
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Inicio de sesión simulado; la página de pedidos redirige al inicio si no hay sesión.
+- Formulario de pedido (nombre, producto y cantidad) con validación y aviso tipo *toast* al registrar.
+- Los pedidos se guardan en `localStorage`, así que siguen ahí al recargar la página.
+- Navegación con Angular Router entre Inicio, Pedido y Acerca de, con barra de navegación reutilizable.
 
-## Code scaffolding
+Usuario de prueba: `cliente` / contraseña `1234`.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Tecnologías
 
-```bash
-ng generate component component-name
-```
+Angular 21 (componentes standalone) · TypeScript · Angular Router · FormsModule · Bootstrap 5
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Cómo ejecutarlo
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+Requisitos: Node.js 20 o superior.
 
 ```bash
-ng build
+git clone https://github.com/connymontero/app-comida.git
+cd app-comida
+npm install
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Abre http://localhost:4200/.
 
-## Running unit tests
+## Estructura
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
+```
+src/app/pages/inicio/    Login y portada
+src/app/pages/pedido/    Formulario y lista de pedidos
+src/app/pages/about/     Acerca de FoodApp
+src/app/components/navbar/
 ```
 
-## Running end-to-end tests
+## Autora
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Constanza Montero · [GitHub](https://github.com/connymontero) · [LinkedIn](https://www.linkedin.com/in/constanza-alejandra-montero-flores-5157942ba)
